@@ -11,11 +11,11 @@ window.JOULU = {
   // Doors open from this moment (Finnish time). Before it, the envelope shows a countdown.
   unlockAt: '2026-12-24T12:10:00+02:00',
 
-  // Front-page song (YouTube video id). Starts at `start` seconds and loops back there
-  // `cutEnd` seconds before the end of the video. cover: true = the video is just a still album
+  // Front-page song (YouTube video id). Starts at `start` seconds and loops back there at `end`
+  // seconds (or `cutEnd` seconds before the end of the video). cover: true = the video is just a still album
   // cover (a "Topic" channel track): show the whole cover in the middle instead of the video.
   // volume: 0–100 (100 = YouTube's full volume).
-  song: { id: 'wQoPoYyk_ag', start: 0, cutEnd: 0, cover: true, volume: 50 },
+  song: { id: 'pP5YoDcYHb4', start: 0, end: 163, volume: 50 },   // end 163 s = 2:43
 
   // Envelope-screen sound (YouTube video id), looped from `start` to `end` seconds.
   envelopeSound: { id: 'vOm8m1aue2Y', start: 30, end: 40 },

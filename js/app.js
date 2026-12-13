@@ -235,10 +235,11 @@
     if (st === -1 || st === 5) { quietUntil = Date.now() + 15000; yt.loadVideoById({ videoId: C.song.id, startSeconds: at }); }
     else { yt.seekTo(at, true); yt.playVideo(); }
   }
-  // loop the song between start and (end - cutEnd); revive it if YouTube drops the player
+  // loop the song between start and end (or cutEnd seconds before the video ends); revive it if
+  // YouTube drops the player
   setInterval(() => {
     if (!ytReady || !wantSong) return;
-    const st = yt.getPlayerState(), t = yt.getCurrentTime(), end = yt.getDuration() - C.song.cutEnd;
+    const st = yt.getPlayerState(), t = yt.getCurrentTime(), end = C.song.end || yt.getDuration() - (C.song.cutEnd || 0);
     if (st === 1 && end > C.song.start && t >= end) { yt.seekTo(C.song.start, true); return; }
     if (!songShouldPlay()) return;
     if (st === 1) { stuck = 0; lastSongT = t; return; }
