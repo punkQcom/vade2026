@@ -2,7 +2,7 @@
 // Change anything in this file, push to GitHub, and the page updates in about a minute.
 window.JOULU = {
   // Envelope text on the first screen
-  recipient: 'Miralle',
+  recipient: 'Valtterille',
 
   // Doors open from this moment (Finnish time). Before it, the envelope shows a countdown.
   unlockAt: '2026-12-24T12:10:00+02:00',
