@@ -32,6 +32,8 @@ h1{position:relative;z-index:2;margin-top:clamp(46px,9dvh,100px);padding:.2em .2
 .tv iframe,.clipyt iframe{position:absolute;left:0;top:-90px;width:100%;height:calc(100% + 180px);border:0;pointer-events:none}
 .tv.tap iframe,.clipyt.tap iframe{pointer-events:auto}
 .tv.tap{animation:ring 1.6s ease-in-out infinite}
+.greet{position:relative;z-index:2;margin:14px 22px 0;text-align:center;font:italic 400 clamp(17px,5vw,21px)/1.35 "Cormorant Garamond",Georgia,serif;color:#f3ead2;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+.greet:empty{display:none}
 .tv.cover iframe{opacity:0}
 .cv-blur,.cv-art{position:absolute;inset:0;pointer-events:none;background:var(--cv) center/auto 100% no-repeat}
 .cv-blur{background-size:178% auto;filter:blur(12px) brightness(.55);transform:scale(1.12)}

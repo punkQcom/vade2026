@@ -406,6 +406,8 @@
 
   // ---------------------------------------------------------------- envelope + countdown
   $('for').textContent = C.recipient;
+  if (C.heading) $('heading').textContent = C.heading;
+  $('greet').textContent = C.greeting || '';
   const unlockAt = new Date(C.unlockAt).getTime();
   const isOpen = () => PREVIEW || Date.now() >= unlockAt;
   function tick() {

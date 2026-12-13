@@ -4,6 +4,10 @@ window.JOULU = {
   // Envelope text on the first screen
   recipient: 'Valtterille',
 
+  // Doors screen: the big heading at the top, and the line under the music video
+  heading: 'Iloista Joulua!',
+  greeting: 'Mukavaa vaihto-oppilaskevättä Hong Kongissa!',
+
   // Doors open from this moment (Finnish time). Before it, the envelope shows a countdown.
   unlockAt: '2026-12-24T12:10:00+02:00',
 
